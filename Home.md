@@ -1,6 +1,6 @@
 # Welcome to the GEO1007-EvWare wiki!
 
-### **EvWare**
+### [EvWare](https://github.com/VagosAplas/GEO1007-EvWare/blob/master/images/EvWare%20name.png)
 
 
 
