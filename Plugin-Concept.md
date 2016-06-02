@@ -1,1 +1,3 @@
-Needs to filled 
+The EvWare web application is mainly designed for users that are interested to search or share events with a community of users. The events are visualized in a map and can be of category1, category2, category3, category4, .. and can have any legitimate time duration. 
+IMAGE
+The user can either share their own events or search for already existing events shared by other users. In order for a user to share their event the user must provide the event’s name, category (tag) and position as well as the opening and closing dates of the event. Automatically, the users position and the sharing date is going to be stored and the events location is going to be determined as inside or outside. Furthermore, the user can search for events that are already shared by other users by choosing the category or the time duration to get events that interest her/him.
