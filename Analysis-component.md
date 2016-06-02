@@ -1,6 +1,6 @@
 ### Automatic self-geolocation
 
-By selecting this function the map automatically zooms in to your geo-location, which is derived from the location of the user''s device.
+By selecting this function the map automatically zooms in to your geo-location, which is derived from the location of the use's device.
 
 ### Save function
 
