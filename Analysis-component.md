@@ -8,4 +8,4 @@ When user registers an event the database checks whether it is inside or outside
 
 ### Search function
 
-THe search function allows the user to select and visualise events. The selection can be between multiple event types, event names and events on certain date and time. 
+The search function allows the user to select and visualise events. The selection can be between multiple event types, event names and events on certain date and time. 
