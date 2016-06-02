@@ -1,6 +1,6 @@
-## Welcome to the GEO1007-EvWare wiki!
+# Welcome to the GEO1007-EvWare wiki!
 
-### EvWare
+### **EvWare**
 
 
 
