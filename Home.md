@@ -4,6 +4,6 @@
 
 ### An editing app that aims to maximize the information dispersion of events.
 ***
-![logo](https://github.com/VagosAplas/GEO1007-EvWare/blob/master/images/Logo%20EvWare.PNG)
+![logo](https://github.com/VagosAplas/GEO1007-EvWare/blob/master/images1/Logo%20EvWare.PNG)
 ***
 
